@@ -1,7 +1,7 @@
-streamlit
-pandas
-joblib
+streamlit==1.61.1
+pandas==3.0.5
+joblib==1.5.3
 scikit-learn==1.6.1
-streamlit-option-menu
-Sastrawi
-supabase>=2.0,<3.0
+streamlit-option-menu==0.4.0
+Sastrawi==1.0.1
+supabase==2.31.0
